@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Language Project | Understanding Language</title>
+  <meta name="description" content="An educational website that teaches key elements of language including diction, syntax, grammar, and rhetorical devices." />
+  <style>
+    :root {
+      --primary: #2a6f97;
+      --secondary: #61a5c2;
+      --accent: #f77f00;
+      --light: #f8f9fa;
+      --dark: #1b263b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background-color: var(--light);
+    }
+
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 1.4rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    section h2 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+      border-bottom: 3px solid var(--accent);
+      display: inline-block;
+      padding-bottom: 0.25rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 1rem;
+    }
+
+    .annotated span {
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    form {
+      display: grid;
+      gap: 1rem;
+      max-width: 500px;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input, textarea, button {
+      padding: 0.75rem;
+      font-size: 1rem;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: var(--secondary);
+    }
+
+    footer {
+      background: var(--dark);
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>Language Project</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#diction">Diction</a></li>
+      <li><a href="#syntax">Syntax</a></li>
+      <li><a href="#grammar">Grammar</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- Homepage -->
+  <section id="home">
+    <h2>Homepage: Language in Action</h2>
+    <div class="card annotated">
+      <p><strong>Selected Speech:</strong> Woodrow Wilson, <em>Address to Congress</em> (April 2, 1917)</p>
+      <p>
+        “The world must be made safe for democracy. <span>[Diction]</span> Its peace must be planted upon the tested foundations of political liberty. <span>[Syntax]</span> We have no selfish ends to serve. We desire no conquest, no dominion. <span>[Parallelism]</span>”
+      </p>
+      <p><em>Annotations:</em> Wilson’s elevated diction appeals to moral responsibility, while parallel sentence structures reinforce his argument and make the message memorable and persuasive.</p>
+    </div>
+    <div class="card">
+      <p><strong>PASTA Analysis (Summary):</strong> <br>
+      <strong>Purpose:</strong> To persuade Congress to enter World War I.<br>
+      <strong>Audience:</strong> Members of Congress and the American public.<br>
+      <strong>Subject:</strong> Democracy, global responsibility, and war.<br>
+      <strong>Tone:</strong> Serious, moral, and resolute.<br>
+      <strong>Argument:</strong> The United States must act to protect democratic values worldwide.</p>
+    </div>
+  </section>
+
+  <!-- Diction -->
+  <section id="diction">
+    <h2>Diction</h2>
+    <div class="card">
+      <p><strong>Diction</strong> is an author or speaker’s choice of words. Effective diction helps communicate tone, purpose, and emotion.</p>
+      <p><strong>In Wilson’s Speech:</strong> Words such as <em>democracy</em>, <em>liberty</em>, and <em>peace</em> create a serious and moral tone.</p>
+      <p><strong>Original Example:</strong> Saying “We must <em>defend</em> our values” is stronger and more purposeful than saying “We should protect our ideas.”</p>
+      <p><em>Mini-lesson:</em> Formal diction is often used in speeches to sound credible and authoritative.</p>
+    </div>
+  </section>
+
+  <!-- Syntax -->
+  <section id="syntax">
+    <h2>Syntax</h2>
+    <div class="card">
+      <p><strong>Syntax</strong> refers to the arrangement of words and phrases to form sentences.</p>
+      <p><strong>In Wilson’s Speech:</strong> He uses longer, complex sentences to explain serious ideas and short sentences to emphasize key points.</p>
+      <p><strong>Original Example:</strong> “We waited. We hoped. We acted.” Short sentences increase urgency.</p>
+      <p><em>Mini-lesson:</em> Writers manipulate syntax to control pacing and emphasis.</p>
+    </div>
+  </section>
+
+  <!-- Parallelism -->
+  <section id="parallelism">
+    <h2>Parallelism</h2>
+    <div class="card">
+      <p><strong>Parallelism</strong> is the repetition of grammatical structures for effect and clarity.</p>
+      <p><strong>In Wilson’s Speech:</strong> “We desire no conquest, no dominion” repeats structure to emphasize peaceful intentions.</p>
+      <p><strong>Original Example:</strong> “We must plan carefully, act responsibly, and lead confidently.”</p>
+    </div>
+  </section>
+
+  <!-- Sentences & Clauses -->
+  <section id="sentences">
+    <h2>Sentences & Clauses</h2>
+    <div class="card">
+      <p><strong>A sentence</strong> expresses a complete thought.</p>
+      <p><strong>A clause</strong> is a group of words with a subject and verb.</p>
+      <ul>
+        <li><strong>Independent Clause:</strong> Can stand alone. <em>(The nation acted.)</em></li>
+        <li><strong>Dependent Clause:</strong> Cannot stand alone. <em>(Because democracy was threatened.)</em></li>
+      </ul>
+      <p><strong>Sentence Elements:</strong></p>
+      <p><strong>Nouns:</strong> democracy, nation<br>
+      <strong>Verbs:</strong> act, defend<br>
+      <strong>Adjectives:</strong> global, peaceful</p>
+    </div>
+  </section>
+
+  <!-- Grammar Corner -->
+  <section id="grammar">
+    <h2>Grammar Corner</h2>
+    <div class="card">
+      <p><strong>Nouns:</strong> Name people, places, or ideas. <em>(freedom)</em></p>
+      <p><strong>Verbs:</strong> Show action or state of being. <em>(protect)</em></p>
+      <p><strong>Adjectives:</strong> Describe nouns. <em>(democratic)</em></p>
+      <p><strong>Adverbs:</strong> Describe verbs. <em>(strongly)</em></p>
+      <p><strong>Coordinating Conjunctions:</strong> Join ideas (FANBOYS). <em>(and, but)</em></p>
+      <p><em>Grammar rules help writers communicate clearly and correctly.</em></p>
+    </div>
+  </section>
+
+  <!-- Punctuation -->
+  <section id="punctuation">
+    <h2>Punctuation</h2>
+    <div class="card">
+      <p><strong>Period:</strong> Ends a statement. <em>(Democracy matters.)</em></p>
+      <p><strong>Comma:</strong> Separates ideas. <em>(Peace, liberty, and justice.)</em></p>
+      <p><strong>Semicolon:</strong> Links related sentences. <em>(The nation waited; action followed.)</em></p>
+      <p><strong>Colon:</strong> Introduces information. <em>(One goal: peace.)</em></p>
+      <p><strong>Apostrophe:</strong> Shows possession. <em>(The nation’s duty.)</em></p>
+      <p><strong>Dash:</strong> Adds emphasis. <em>(The decision—though difficult—was necessary.)</em></p>
+    </div>
+  </section>
+
+  <!-- Active & Passive Voice -->
+  <section id="voice">
+    <h2>Active and Passive Voice</h2>
+    <div class="card">
+      <p><strong>Active Voice:</strong> The subject performs the action. <em>(The nation declared war.)</em></p>
+      <p><strong>Passive Voice:</strong> The action is done to the subject. <em>(War was declared by the nation.)</em></p>
+      <p>Wilson mainly uses active voice to sound direct and confident.</p>
+    </div>
+  </section>
+
+  <!-- Subject Verb Agreement -->
+  <section id="agreement">
+    <h2>Subject-Verb Agreement</h2>
+    <div class="card">
+      <p>Subjects and verbs must match in number.</p>
+      <p><strong>Singular:</strong> The nation <em>acts</em>.</p>
+      <p><strong>Plural:</strong> The nations <em>act</em>.</p>
+      <p>Correct agreement improves clarity and professionalism.</p>
+    </div>
+  </section>
+
+  <!-- Metonymy & Synecdoche -->
+  <section id="figurative">
+    <h2>Metonymy and Synecdoche</h2>
+    <div class="card">
+      <p><strong>Metonymy:</strong> Replacing something with a related concept. <em>(The White House decided.)</em></p>
+      <p><strong>Synecdoche:</strong> A part represents the whole. <em>(All hands on deck.)</em></p>
+      <p><strong>In Wilson’s Speech:</strong> He often refers to “the world” to represent global nations.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Language Project Website | Educational Use</p>
+</footer>
+
+</body>
+</html>
